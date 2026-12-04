@@ -1,0 +1,6 @@
+/* Era of i | Run both RPG examples in the chosen development library. */
+PGM PARM(&LIB)
+    DCL VAR(&LIB) TYPE(*CHAR) LEN(10)
+    CALL PGM(&LIB/HELLO)
+    CALL PGM(&LIB/CUSTLIST)
+ENDPGM

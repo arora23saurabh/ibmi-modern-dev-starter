@@ -1,0 +1,9 @@
+{
+  "description": "Era of i - IBM i Modern Development Starter Kit",
+  "version": "0.1.1",
+  "license": "MIT",
+  "objlib": "&STARTLIB",
+  "includePath": [],
+  "preUsrlibl": [],
+  "postUsrlibl": []
+}

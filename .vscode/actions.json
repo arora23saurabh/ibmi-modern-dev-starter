@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Era of i: Deploy & Build",
+    "command": "if [ -f ./build.sh ]; then /QOpenSys/usr/bin/sh ./build.sh '&STARTLIB'; else echo 'build.sh not found. Check the workspace deploy directory.'; pwd; exit 1; fi",
+    "extensions": ["GLOBAL"],
+    "environment": "pase",
+    "deployFirst": true
+  },
+  {
+    "name": "Era of i: Run Demo (already built)",
+    "command": "/QOpenSys/usr/bin/sh ./build.sh '&STARTLIB' run",
+    "extensions": ["GLOBAL"],
+    "environment": "pase",
+    "deployFirst": false
+  }
+]

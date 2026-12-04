@@ -1,0 +1,7 @@
+.env
+.env.local
+.env.*.local
+.logs/
+.evfevent/
+*.log
+.DS_Store

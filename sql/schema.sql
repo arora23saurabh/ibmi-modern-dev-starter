@@ -1,0 +1,8 @@
+-- Era of i | Demo data only. Created once by build.sh.
+CREATE TABLE CUSTOMER (
+    CUST_ID INTEGER NOT NULL PRIMARY KEY,
+    CUST_NAME VARCHAR(24) NOT NULL,
+    CITY VARCHAR(20) NOT NULL,
+    STATUS CHAR(1) NOT NULL DEFAULT 'A',
+    CHECK (STATUS IN ('A', 'I'))
+);
